@@ -13,19 +13,19 @@ const Features = () => {
       icon: Brain,
       emoji: '🧠',
       title: 'AI-Powered Quizzes',
-      description: 'Teachers can scan or input content, and SnapClass.AI will generate subjective questions instantly without needing the internet.',
+      description: 'Teachers can scan or input content, and SnapClass will generate subjective questions instantly without needing the internet.',
     },
     {
       icon: WifiOff,
       emoji: '🚫',
       title: 'Works Offline',
-      description: 'Designed for classrooms with limited connectivity, SnapClass.AI performs all AI tasks — from analysis to test generation — fully offline.',
+      description: 'Designed for classrooms with limited connectivity, SnapClass performs all AI tasks — from analysis to test generation — fully offline.',
     },
     {
       icon: Users,
       emoji: '🧑‍🏫',
       title: 'Track Student Learning Gaps',
-      description: 'SnapClass.AI highlights conceptual weaknesses based on answers and gives actionable insights to both teachers and students.',
+      description: 'SnapClass highlights conceptual weaknesses based on answers and gives actionable insights to both teachers and students.',
     },
   ];
 
@@ -34,7 +34,7 @@ const Features = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">
-            What SnapClass.AI Can Do
+            What SnapClass Can Do
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
             Powerful AI features that transform how you learn and teach, all working seamlessly offline
@@ -67,11 +67,11 @@ const Features = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2">
             <div className="p-8 lg:p-12 flex flex-col justify-center">
               <h3 className="text-2xl font-bold text-gray-900 mb-4">
-                See SnapClass.AI in Action
+                See SnapClass in Action
               </h3>
               <p className="text-gray-600 mb-6">
-              SnapClass.AI focuses on understanding how well they were learned. By combining 
-              automated content generation and offline connectivity, SnapClass.AI gives teachers 
+              SnapClass focuses on understanding how well they were learned. By combining 
+              automated content generation and offline connectivity, SnapClass gives teachers 
               what really matters — a clear picture of each student’s comprehension.
               </p>
               <div className="space-y-4">

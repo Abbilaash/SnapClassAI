@@ -94,6 +94,43 @@ const Audience = () => {
             </div>
           </div>
         </div>
+
+        {/* Minimum Requirements */}
+        <div className="mt-16">
+          <div className="text-center mb-8">
+            <h3 className="text-2xl font-bold text-gray-900 mb-3">Minimum Requirements</h3>
+            <p className="text-gray-600">Ensure your device meets the baseline specifications for the best experience</p>
+          </div>
+
+          <div className="bg-gradient-to-br from-purple-50 to-white rounded-3xl p-8 shadow-lg border border-purple-100">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+              <div className="bg-white rounded-2xl p-6 border border-purple-100">
+                <div className="text-sm text-purple-600 font-semibold mb-1">Processor</div>
+                <div className="text-gray-900 font-medium">Snapdragon X Elite</div>
+              </div>
+              <div className="bg-white rounded-2xl p-6 border border-purple-100">
+                <div className="text-sm text-purple-600 font-semibold mb-1">RAM</div>
+                <div className="text-gray-900 font-medium">8 GB</div>
+              </div>
+              <div className="bg-white rounded-2xl p-6 border border-purple-100">
+                <div className="text-sm text-purple-600 font-semibold mb-1">Free Storage</div>
+                <div className="text-gray-900 font-medium">8 GB</div>
+              </div>
+              <div className="bg-white rounded-2xl p-6 border border-purple-100">
+                <div className="text-sm text-purple-600 font-semibold mb-1">Graphics</div>
+                <div className="text-gray-900 font-medium">Qualcomm Adreno X1-85</div>
+              </div>
+              <div className="bg-white rounded-2xl p-6 border border-purple-100">
+                <div className="text-sm text-purple-600 font-semibold mb-1">Operating System</div>
+                <div className="text-gray-900 font-medium">Windows 10 or higher</div>
+              </div>
+              <div className="bg-white rounded-2xl p-6 border border-purple-100">
+                <div className="text-sm text-purple-600 font-semibold mb-1">Device</div>
+                <div className="text-gray-900 font-medium">PC</div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   );

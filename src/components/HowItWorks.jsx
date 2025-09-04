@@ -121,9 +121,9 @@ const HowItWorks = () => {
             <p className="text-purple-100 mb-6 max-w-2xl mx-auto">
               Join thousands of students and teachers who are already using SnapClass.AI to enhance their learning experience.
             </p>
-            <button className="bg-white text-purple-600 px-8 py-3 rounded-full font-semibold hover:shadow-lg transform hover:scale-105 transition-all duration-300">
+            <a href="https://apps.microsoft.com/detail/9pgsd2855c8z" target="_blank" rel="noopener noreferrer" className="bg-white text-purple-600 px-8 py-3 rounded-full font-semibold hover:shadow-lg transform hover:scale-105 transition-all duration-300">
               Download SnapClass.AI Now
-            </button>
+            </a>
           </div>
         </div>
       </div>

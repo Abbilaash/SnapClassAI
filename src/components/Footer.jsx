@@ -55,7 +55,7 @@ const Footer = () => {
               <li><a href="#features" className="text-gray-400 hover:text-white transition-colors duration-200">Features</a></li>
               <li><a href="#how-it-works" className="text-gray-400 hover:text-white transition-colors duration-200">How It Works</a></li>
               <li><a href="#audience" className="text-gray-400 hover:text-white transition-colors duration-200">Who Uses It</a></li>
-              <li><a href="#" className="text-gray-400 hover:text-white transition-colors duration-200 flex items-center">
+              <li><a href="https://apps.microsoft.com/detail/9pgsd2855c8z" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors duration-200 flex items-center">
                 Download App <ExternalLink size={14} className="ml-1" />
               </a></li>
             </ul>
@@ -66,8 +66,6 @@ const Footer = () => {
             <h3 className="font-semibold mb-4">Company</h3>
             <ul className="space-y-2">
               <li><a href="#team" className="text-gray-400 hover:text-white transition-colors duration-200">Our Team</a></li>
-              <li><a href="#" className="text-gray-400 hover:text-white transition-colors duration-200">Privacy Policy</a></li>
-              <li><a href="#" className="text-gray-400 hover:text-white transition-colors duration-200">Terms of Service</a></li>
               <li><a href="mailto:abbilaashat@gmail.com" className="text-gray-400 hover:text-white transition-colors duration-200">Support</a></li>
             </ul>
           </div>
@@ -77,7 +75,7 @@ const Footer = () => {
         <div className="border-t border-gray-800 mt-8 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="text-gray-400 text-sm mb-4 md:mb-0">
-              © 2025 SnapClass. All rights reserved. Built with{' '}
+              © 2025 SnapClass.AI. All rights reserved. Built with{' '}
               <Heart size={14} className="inline text-red-500" />{' '}
               for education.
             </div>
